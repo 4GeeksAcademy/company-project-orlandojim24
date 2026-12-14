@@ -1,0 +1,11 @@
+{
+  "name": "nexova-milestone-2",
+  "version": "1.0.0",
+  "description": "Nexova Milestone 2 - Domain Models",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
