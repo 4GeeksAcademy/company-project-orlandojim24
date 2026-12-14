@@ -306,3 +306,53 @@ This template was built as part of the 4Geeks Academy AI Engineering Career Prog
 You can find other templates and resources like this at the [4Geeks Academy GitHub page](https://github.com/4geeksacademy).
 
 _This template is maintained by 4Geeks Academy for the AI Engineering track. For exclusive use in the programme._
+
+---
+
+## Nexova — Milestone 2: Programming Fundamentals
+
+### Overview
+
+TypeScript utilities for Nexova's candidate management,
+vacancy matching, and selection reporting system.
+
+### Implementation
+
+| File | Responsibility |
+| --- | --- |
+| src/types/models.ts | Domain interfaces and union types |
+| src/utils/collections.ts | Candidate filtering and sorting |
+| src/utils/search.ts | Linear and binary search |
+| src/utils/transformations.ts | Scoring, ranking, grouping and reporting |
+| src/utils/validations.ts | Business rule and email validation |
+
+### Candidate Scoring
+
+- Skills: 40 points
+- Experience: 20 points
+- Seniority: 15 points
+- English proficiency: 15 points
+- Salary expectations: 10 points
+
+The total score ranges from 0 to 100.
+Combined skills points are capped at 40.
+Salary expectations below the minimum receive 10 points.
+Binary salary search requires an ascending salary-sorted array.
+
+### Installation and Type Checking
+
+```bash
+npm ci
+npm run typecheck
+```
+
+### Verification
+
+- 3 domain interfaces and 6 union types.
+- 18 implemented utility functions.
+- Strict TypeScript type checking.
+- Defensive input handling.
+- Non-mutating collection operations.
+- Functional checks across all utility modules.
+- All 19 final manual validation assertions passed.
+
